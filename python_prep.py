@@ -15,22 +15,34 @@
 def exercise_1(S):
 
     # TODO: Add up the numbers in S using a for-loop and return the sum.
+    output = 0
+    for i in range(len(S)):
+        output += S[i]
 
-    return 
+    return output
 
 def exercise_2(S):
 
     # TODO: Add up the numbers in S in 2 lines or less and return the sum.
-
-    return 
+    output = sum(S)
+    return output
 
 def exercise_3():
 
     # TODO: Build a dictionary with:
     #  - keys: tuple of points (x, y)
     #  - values: value of function f = 8x + 3y
-
-    return 
+    flist = []
+    dict = {}
+    for i in range(0,6):
+        flist.append((i,i))
+    
+    for j in flist:
+        newval = 0
+        newval = 8*j[0]+3*j[1]
+        dict[j] = newval
+        
+    return dict
 
 # ------- Main program -------
 if __name__ == "__main__":
